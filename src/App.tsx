@@ -67,7 +67,7 @@ function App() {
   }
 
   return <div id="top" className={largeText ? 'site large-text' : 'site'}>
-    <div className="topline"><span><span className="status-dot" /> Geriatrician-led care for your loved ones</span><a href={`tel:${phone}`}><Phone size={14} /> Call us: +91 78711 11247</a></div>
+    <div className="topline"><span><span className="status-dot" /> Geriatrician-led care for your loved ones</span><a href={`tel:${phone}`}><Phone size={14} /> Call us now: +91 78711 11247</a></div>
     <header className="header">
       <div className="container nav-wrap">
         <Brand />
@@ -79,7 +79,7 @@ function App() {
           <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
           <button className="text-size" type="button" onClick={() => setLargeText(!largeText)} aria-pressed={largeText} aria-label={largeText ? 'Use standard text size' : 'Make text larger'}>A<span>A</span></button>
         </nav>
-        <div className="nav-actions"><a className="nav-call" href={`tel:${phone}`} aria-label="Call us"><Phone size={18} /></a><Button href="#contact" className="nav-cta">Talk to our team</Button><button className="menu-button" type="button" aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button></div>
+        <div className="nav-actions"><a className="header-call" href={`tel:${phone}`} aria-label="Call us now at +91 78711 11247"><span className="header-call-icon"><Phone size={20} /></span><span><small>CALL US NOW</small><strong>+91 78711 11247</strong></span></a><button className="menu-button" type="button" aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button></div>
       </div>
     </header>
 
@@ -91,7 +91,7 @@ function App() {
             <div className="eyebrow"><span className="eyebrow-line" /> CARE THAT FEELS LIKE FAMILY</div>
             <h1 id="hero-title">Growing older, <em>living better.</em></h1>
             <p>Thoughtful health care for older adults, guided by geriatricians and built around the life they love.</p>
-            <div className="hero-buttons"><Button href="#plans">Explore memberships</Button><a className="link-arrow" href="#care">See how we care <ArrowRight size={18} /></a></div>
+            <div className="hero-buttons"><a className="button hero-call" href={`tel:${phone}`} aria-label="Call us now at +91 78711 11247"><Phone size={22} /><span><small>CALL US NOW</small><strong>+91 78711 11247</strong></span><ArrowUpRight size={19} /></a><a className="link-arrow" href="#plans">Explore memberships <ArrowRight size={18} /></a></div>
             <div className="hero-trust"><span className="trust-icon"><ShieldCheck size={21} /></span><span>Support day and night<br /><strong>for you and your family</strong></span></div>
           </div>
           <div className="hero-visual">
@@ -146,6 +146,7 @@ function App() {
     </main>
 
     <footer className="footer"><div className="container"><div className="footer-top"><div className="footer-brand"><Brand /><p>Thoughtful care. More confident days.</p></div><div className="footer-links"><div><h4>Explore</h4><a href="#care">Our care</a><a href="#plans">Membership plans</a><a href="#how-it-works">How it works</a><a href="#faq">Questions</a></div><div><h4>Our locations</h4>{locations.map((loc, index) => <button type="button" className={activeLocation === index ? 'active-location' : ''} onClick={() => setActiveLocation(index)} key={loc.city}>{loc.city}</button>)}</div></div><div className="footer-address"><span><MapPin size={19} /> {locations[activeLocation].city}</span><p>{locations[activeLocation].address}</p></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Dr Rahul’s Elder Care. All rights reserved.</span><span>Made with care, for every generation <Heart size={14} fill="currentColor" /></span></div></div></footer>
+    <a className="mobile-call-bar" href={`tel:${phone}`} aria-label="Call us now at +91 78711 11247"><span className="mobile-call-icon"><Phone size={22} /></span><span><small>CALL US NOW</small><strong>+91 78711 11247</strong></span><ArrowUpRight size={21} /></a>
   </div>
 }
 
