@@ -39,7 +39,7 @@ const locations = [
 ]
 
 const phone = '+917871111247'
-const email = 'manager@drrahuleldercare.com'
+const email = 'manager@drrahulseldercare.com'
 
 function Brand() {
   return <a className="brand" href="#top" aria-label="Dr Rahul's Elder Care, home">
